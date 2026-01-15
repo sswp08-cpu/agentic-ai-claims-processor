@@ -1,0 +1,24 @@
+{
+    "id": "claim_standard_upload",
+    "provider_id": "prov_123",
+    "patient_id": "pat_abc",
+    "diagnosis_codes": [
+        "J01.90"
+    ],
+    "procedure_codes": [
+        "99213"
+    ],
+    "total_amount": 150.00,
+    "documents": [
+        {
+            "id": "doc_1",
+            "type": "receipt",
+            "content": "Receipt for visit...",
+            "verified": true
+        }
+    ],
+    "metadata": {
+        "submission_ip": "192.168.1.1",
+        "submission_time": "2023-10-27T10:00:00Z"
+    }
+}

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Purple Theme Utilities */
+.bg-deep-purple {
+    background-color: #2e1065; /* violet-950 */
+}
+
+.bg-card-purple {
+    background-color: #1e1b4b; /* indigo-950 */
+}
+
+.text-glow {
+    text-shadow: 0 0 10px rgba(139, 92, 246, 0.5);   
+}

@@ -1,0 +1,24 @@
+{
+    "id": "claim_missing_upload",
+    "provider_id": "prov_123",
+    "patient_id": "pat_def",
+    "diagnosis_codes": [
+        "S83.511A"
+    ],
+    "procedure_codes": [
+        "29881"
+    ],
+    "total_amount": 5000.00,
+    "documents": [
+        {
+            "id": "doc_3",
+            "type": "referral",
+            "content": "Referral to ortho",
+            "verified": true
+        }
+    ],
+    "metadata": {
+        "submission_ip": "192.168.1.2",
+        "submission_time": "2023-10-28T09:00:00Z"
+    }
+}

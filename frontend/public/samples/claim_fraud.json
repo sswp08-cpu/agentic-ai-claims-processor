@@ -1,0 +1,25 @@
+{
+    "id": "claim_fraud_upload",
+    "provider_id": "prov_666",
+    "patient_id": "pat_xyz",
+    "diagnosis_codes": [
+        "M54.5"
+    ],
+    "procedure_codes": [
+        "97110",
+        "97140"
+    ],
+    "total_amount": 1200.00,
+    "documents": [
+        {
+            "id": "doc_2",
+            "type": "invoice",
+            "content": "Generic Invoice",
+            "verified": false
+        }
+    ],
+    "metadata": {
+        "submission_ip": "10.0.0.99",
+        "submission_time": "2023-10-27T10:05:00Z"
+    }
+}

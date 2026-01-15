@@ -1,0 +1,28 @@
+
+# Environment Variables
+.env
+.env.local
+.venv
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+_pycache_/
+
+# Dependencies
+node_modules/
+.npm/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# MCP & Logs
+logs/
+*.log

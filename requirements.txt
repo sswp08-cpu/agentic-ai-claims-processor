@@ -1,0 +1,11 @@
+langchain
+langgraph
+pydantic
+python-dotenv
+fastapi
+uvicorn
+groq
+PyMuPDF
+mcp[cli]
+sse-starlette
+python-multipart
